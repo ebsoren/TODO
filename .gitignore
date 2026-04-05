@@ -1,0 +1,16 @@
+.env
+
+# Jac build artifacts
+.jac/
+
+# Dependencies
+node_modules/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
